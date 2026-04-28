@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insurance System</title>
+    <link rel="stylesheet" href="ins.css">
+</head>
+<body>
+
+<h2>Insurance Policy Management</h2>
+
+
+<div class="box">
+    <h3>Apply Policy</h3>
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="number" id="age" placeholder="Age"><br>
+    <input type="number" id="coverage" placeholder="Coverage Amount"><br>
+    <button onclick="applyPolicy()">Apply</button>
+</div>
+
+<div class="box">
+    <h3>Underwriter</h3>
+    <button onclick="approvePolicy()">Approve</button>
+    <button onclick="rejectPolicy()">Reject</button>
+</div>
+
+
+<div class="box">
+    <h3>Raise Claim</h3>
+    <input type="number" id="claimAmount" placeholder="Claim Amount"><br>
+    <button onclick="raiseClaim()">Submit Claim</button>
+</div>
+
+<div class="box">
+    <h3>Renew Policy</h3>
+    <input type="number" id="claimAmount" placeholder="Claim Amount"><br>
+    <button onclick="raiseClaim()">Submit Claim</button>
+</div>
+
+
+<div class="box">
+    <h3>Status</h3>
+    <p id="output"></p>
+</div>
+
+<script src="ins.js"></script>
+</body>
+</html>
+
